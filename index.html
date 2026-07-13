@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sufian Kiyani — Full-stack Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="noise"></div>
+<div class="glow-orb glow-orb--1"></div>
+<div class="glow-orb glow-orb--2"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- SIDEBAR -->
+<aside class="rail">
+  <div class="rail-top">
+    <a href="#top" class="rail-logo">SK<span>.</span></a>
+  </div>
+  <nav class="rail-nav">
+    <a href="#work" class="rail-link active"><span class="dot"></span><span class="rail-label">Work</span></a>
+    <a href="#experience" class="rail-link"><span class="dot"></span><span class="rail-label">Experience</span></a>
+    <a href="#stack" class="rail-link"><span class="dot"></span><span class="rail-label">Stack</span></a>
+    <a href="#proof" class="rail-link"><span class="dot"></span><span class="rail-label">Proof</span></a>
+    <a href="#contact" class="rail-link"><span class="dot"></span><span class="rail-label">Contact</span></a>
+  </nav>
+  <div class="rail-social">
+    <a href="#" class="rail-social-link" aria-label="GitHub">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+    </a>
+    <a href="#" class="rail-social-link" aria-label="LinkedIn">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+    </a>
+    <a href="#" class="rail-social-link" aria-label="X">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg>
+    </a>
+  </div>
+  <div class="rail-bottom">
+    <span class="status-pill"><i></i>Open to work</span>
+  </div>
+</aside>
+
+<!-- MOBILE NAV -->
+<nav class="mobile-nav">
+  <a href="#work" class="mob-link active">Work</a>
+  <a href="#experience" class="mob-link">Experience</a>
+  <a href="#stack" class="mob-link">Stack</a>
+  <a href="#proof" class="mob-link">Proof</a>
+  <a href="#contact" class="mob-link">Contact</a>
+</nav>
+
+<!-- MAIN -->
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-grid">
+      <div class="hero-copy" data-reveal>
+        <h1 class="hero-title">
+          I build products that <span class="hl">ship</span> —
+          and hold up when they <span class="hl-outline">scale</span>.
+        </h1>
+        <p class="hero-sub">
+          Six years turning ambiguous briefs into fast, dependable software —
+          SaaS platforms, AI products, and logistics systems that carry real
+          traffic, not just demo traffic.
+        </p>
+        <div class="hero-cta">
+          <a href="#work" class="btn btn-solid">View selected work <i class="arrow">→</i></a>
+          <a href="#contact" class="btn btn-ghost">Start a project</a>
+        </div>
+      </div>
+
+      <div class="console" data-reveal>
+        <div class="console-head">
+          <span class="console-dot r"></span><span class="console-dot y"></span><span class="console-dot g"></span>
+          <span class="console-title">deploy.log</span>
+          <span class="console-live"><i></i>live</span>
+        </div>
+        <div class="console-body" id="consoleBody"><span class="console-cursor">▊</span></div>
+        <div class="console-foot">
+          <div class="cf-item"><span class="cf-num" data-count="127">0</span><span class="cf-label">deploys / yr</span></div>
+          <div class="cf-item"><span class="cf-num" data-count="99.98" data-decimal="2">0</span><span class="cf-label">% uptime</span></div>
+          <div class="cf-item"><span class="cf-num" data-count="6">0</span><span class="cf-label">yrs shipping</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-stats" data-reveal>
+      <div class="stat">
+        <span class="stat-num" data-count="55">0</span><span class="stat-plus">+</span>
+        <p>Products shipped</p>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="127" data-prefix="$">0</span><span class="stat-plus">K</span>
+        <p>Earned freelancing</p>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="6">0</span><span class="stat-plus">+</span>
+        <p>Years in production</p>
+      </div>
+      <div class="stat stat-badge">
+        <span class="badge-star">★★★★★</span>
+        <p>Top-rated across platforms</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL MARQUEE -->
+  <section class="marquee-wrap" aria-label="Client feedback">
+    <div class="marquee-head">
+      <p class="section-kicker">What clients say</p>
+      <a href="#proof" class="mini-link">Verify all testimonials ↗</a>
+    </div>
+    <div class="marquee-track" id="testiTrack"></div>
+  </section>
+
+  <!-- SELECTED WORK -->
+  <section class="work" id="work">
+    <div class="section-head" data-reveal>
+      <p class="section-kicker">Selected work</p>
+      <h2>Production apps for founders,<br>investors and personal builds.</h2>
+    </div>
+    <div class="work-list" id="workList"></div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience" id="experience">
+    <div class="section-head" data-reveal>
+      <p class="section-kicker">Experience</p>
+      <h2>Eight roles, three continents' worth<br>of clients — from leadership to launch.</h2>
+    </div>
+    <div class="exp-summary" data-reveal>
+      <div class="exp-cert">
+        <span class="exp-label">Certification</span>
+        <span class="exp-value">HackFest 3.0 — Runner Up</span>
+        <span class="exp-date">Islamabad · Jul 2025</span>
+      </div>
+      <div class="exp-cert">
+        <span class="exp-label">Education</span>
+        <span class="exp-value">B.Sc. Software Engineering</span>
+        <span class="exp-date">COMSATS University · Islamabad</span>
+      </div>
+    </div>
+    <div class="timeline" id="timeline"></div>
+  </section>
+
+  <!-- STACK -->
+  <section class="stack" id="stack">
+    <div class="section-head" data-reveal>
+      <p class="section-kicker">Stack</p>
+      <h2>The tools I reach for when<br>shipping fast, durable products.</h2>
+    </div>
+    <div class="stack-marquee">
+      <div class="stack-track" id="stackTrackA"></div>
+    </div>
+    <div class="stack-marquee reverse">
+      <div class="stack-track" id="stackTrackB"></div>
+    </div>
+  </section>
+
+  <!-- CLIENT PROOF -->
+  <section class="proof" id="proof">
+    <div class="section-head" data-reveal>
+      <p class="section-kicker">Client proof</p>
+      <h2>Feedback from shipped projects<br>and speech — unredacted and on record.</h2>
+    </div>
+    <div class="proof-grid" id="proofGrid"></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-card" data-reveal>
+      <div class="contact-card-top">
+        <h2>Let's build<br>something great.</h2>
+        <a href="#contact" class="btn btn-solid">Start a project <i class="arrow">→</i></a>
+      </div>
+      <div class="contact-card-bottom">
+        <a href="mailto:hello@sufiankiyani.dev" class="contact-email">hello@sufiankiyani.dev</a>
+        <div class="contact-meta">
+          <div><span>Based in</span>Lahore, Pakistan</div>
+          <div><span>Hours</span>GMT+5, flexible</div>
+          <div><span>Reply</span>Within a day</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>© 2026 Sufian Kiyani — built &amp; shipped by hand.</span>
+    <div class="footer-links">
+      <a href="#">GitHub</a><a href="#">LinkedIn</a><a href="#">X</a>
+    </div>
+  </footer>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
